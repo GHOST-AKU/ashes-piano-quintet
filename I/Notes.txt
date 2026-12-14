@@ -1,0 +1,50 @@
+灰烬圆舞曲    Valse des cendres
+钢琴五重奏，单乐章，78 小节
+
+第一小提琴、第二小提琴、中提琴、大提琴与钢琴
+
+开篇的四音动机是 D、降 E、A、F。先听中提琴上行的半音，再听降 E 到 A 的三全音。这个跳进在快段成了重音，到结尾又缩回轻声的三拍子里。
+
+排练提示
+
+A    0:00    第 1 小节
+中提琴一弓唱出主题。钢琴在第二、三拍轻触和弦，低音保持共鸣。
+
+B    0:20    第 9 小节
+第一小提琴接过主题。大提琴拨弦可以略向前推，给旋律留一些伸缩余地。
+
+C    0:49    第 21 小节
+七拍按 2 + 2 + 3，五拍按 2 + 3。保持八分音符等长，让错开的重音带出摇晃感。
+
+D    1:06    第 33 小节
+第 37 小节短暂回到三拍子，速度不变。第 48 小节的两次齐奏要收得干净，让休止显出来。
+
+E    1:28    第 49 小节
+钢琴用弱音踏板，右踏板随和声浅换。弦乐靠近指板，尽量少用揉弦。各自守住时值，听相邻声部间的拍频。
+
+F    2:04    第 59 小节
+大提琴带回主题。钢琴把左右手接成一条长线，把最宽的音响留到第 67 至 69 小节。
+
+G    2:33    第 71 小节
+中提琴回到开头的语气。最后三拍，钢琴右手从 F 经 E 落到 D，弦乐与钢琴一起收音，让余响自然消失。
+
+文件说明
+
+PDF 总谱和五份分谱采用 A4 纸幅。MusicXML 4.0 总谱可用于编辑和重新排版。
+MP3 为立体声采样演奏，44.1 kHz，320 kbps，含自由速度、延长与尾响，共 3 分钟。制谱软件按标示速度回放时，时长和音色会有差异。
+
+采样来源
+
+钢琴    Alexander Holm，Salamander Grand Piano V3，采用 kinwie 整理的 FLAC 采样
+https://github.com/sfzinstruments/SalamanderGrandPiano
+Creative Commons Attribution 3.0 Unported
+https://creativecommons.org/licenses/by/3.0/
+采样经选取、裁切、重采样、力度与包络调整、均衡和混响处理。
+
+弦乐    Lawrence Fritts，University of Iowa Electronic Music Studios
+University of Iowa Musical Instrument Samples
+https://theremin.music.uiowa.edu/MIS.html
+
+弦乐    Versilian Studios，VSCO 2 Community Edition，CC0 1.0
+https://github.com/sgossner/VSCO-2-CE
+https://creativecommons.org/publicdomain/zero/1.0/

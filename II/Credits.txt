@@ -1,0 +1,51 @@
+灰烬圆舞曲   II. 灰 · 木 · 白
+Valse des cendres   II
+
+钢琴五重奏，第二乐章
+两把小提琴、中提琴、大提琴、钢琴。第一小提琴主奏。
+本曲为原创作品。MP3 采用独奏乐器采样制作，以下为录音素材的署名与许可。
+
+特殊弦乐奏法
+
+Alex Dee，Violin sounds and techniques，2006
+https://commons.wikimedia.org/wiki/File:Violin_sounds_and_techniques.ogg
+按录音作者提供的 Creative Commons Attribution 2.5 许可使用。
+https://creativecommons.org/licenses/by/2.5/
+使用了弓杆击弦、自然泛音及 A 弦泛音滑奏录音，做了剪辑、滤波、调音、移调、力度调整和混音。
+Alex Dee — Violin sounds and techniques (2006), CC BY 2.5. Edited, filtered, retuned, transposed, level-matched and mixed.
+
+Poppy Crum 演奏，batchku 录制，Poppy Violin Sustains，2005
+https://freesound.org/people/batchku/packs/580/
+使用了靠琴马拉奏和泛音录音。CC0 1.0。
+
+maronid，snap-pizz.wav，2022
+https://freesound.org/s/661854/
+使用了经原作者处理的大提琴巴托克拨弦录音。CC0 1.0。
+
+其他弦乐素材
+
+Versilian Studios，VSCO 2 Community Edition
+https://github.com/sgossner/VSCO-2-CE
+小提琴颤弓、持弓长音和跳弓等。CC0 1.0。
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Lawrence Fritts，University of Iowa Electronic Music Studios
+University of Iowa Musical Instrument Samples
+https://theremin.music.uiowa.edu/MIS.html
+使用小提琴、中提琴和大提琴的分弦长音与拨奏。该音库允许自由使用。
+
+钢琴
+
+Alexander Holm，Salamander Grand Piano V3，kinwie 整理的 FLAC 版
+https://github.com/sfzinstruments/SalamanderGrandPiano
+Creative Commons Attribution 3.0 Unported
+https://creativecommons.org/licenses/by/3.0/
+剪辑、重采样、力度分层、包络调整与混音。
+Alexander Holm — Salamander Grand Piano V3, CC BY 3.0. Trimmed, resampled, velocity-mapped, enveloped and mixed.
+
+录音说明
+
+部分低声部弓杆声取自小提琴采样，按声部音区移调；部分颤弓叠加了原乐器长音与弓压变化。
+第 177 至 179 小节采用一段连续的真实泛音滑奏，谱面给出方向与时值，滑过的泛音点允许自由变化。
+颤弓按无量处理。滑音、弓压、移调及各声部起音的微小时间差均在 MP3 中单独处理。
+MP3 按 44.1 kHz、立体声、320 kbps 输出，含最终余响共 5 分钟。
