@@ -1,5 +1,7 @@
 # 灰烬
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Q0V82CLC7G)
+
 钢琴五重奏 · 两把小提琴、中提琴、大提琴与钢琴
 
 ## 编者按
